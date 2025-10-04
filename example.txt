@@ -1,0 +1,1 @@
+& C:/Users/Drew/AppData/Local/Programs/Python/Python313/python.exe c:/Users/Drew/documents/projects/Text_File_Creator/Text_File_Creator.py created this fileTheir favorite color is & C:/Users/Drew/AppData/Local/Programs/Python/Python313/python.exe c:/Users/Drew/documents/projects/Text_File_Creator/Text_File_Creator.py
